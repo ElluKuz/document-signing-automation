@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+venv/
+.envrc
+
+# Local data
+data/
+*.db
+*.csv
+
+# Secrets
+.env
+*.env
+credentials.json
+*.json
+*.pem
+*.key
+
+# System
+.DS_Store
+.idea/
+.vscode/
